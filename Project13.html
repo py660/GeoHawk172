@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project13 - GeoGebra 3D</title>
+  <script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+<body style="margin: 0; padding: 0; overflow: hidden;">
+  <div id="ggb-element"></div>
+
+  <script>
+    var params = {
+      "appName": "3d",
+      "width": window.innerWidth,
+      "height": window.innerHeight,
+      "showToolBar": false,
+      "allowStyleBar": true,
+      "showAlgebraInput": false,
+      "showMenuBar": false,
+      "showResetIcon": true,
+      "enableRightClick": true,
+      "filename": "Project13.ggb"
+    };
+
+    var applet = new GGBApplet(params, true);
+    window.addEventListener("load", function() {
+      applet.inject('ggb-element');
+    });
+  </script>
+</body>
+</html>
